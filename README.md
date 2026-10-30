@@ -3,7 +3,7 @@
 Code for the manuscript
 
 > Su, W., Chen, M. & Jiang, D. *Disparities in potential exposure to wastewater-derived PFAS and returns on mitigation
-> investments in the United States* (submitted to *Nature Sustainability*).
+> investments in the United States*.
 
 The code (1) trains random forest models on effluent PFAS data from 441 wastewater treatment plants (WWTPs) and predicts
 the probability that each of the 15,555 WWTPs in the contiguous United States discharges high concentrations and loads of
